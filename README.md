@@ -5,15 +5,18 @@ Clear documentation starts with understanding the system underneath, so this rep
 
 ## Progress
 
-_Last updated: 2026-11-02_
+_Last updated: 2026-12-24_
 
 ### Completed
 
-
+- Nov 2, 2026: Google Skills, Introduction to Google Security
+  Operations (SOAR) – [badge link]
 
 ### In progress
 
-- Google skills - Security Operations learning path (SIEM, SOAR, Deep Dive, Threat Intelligence).
+- Google Skills (public): Security Operations learning path.
+
+  Next up: SIEM, then Deep Dive and Threat Intelligence
 
 ## Contact
 
