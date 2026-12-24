@@ -9,8 +9,8 @@ _Last updated: 2026-12-24_
 
 ### Completed
 
-- Nov 2, 2026: Google Skills, Introduction to Google Security
-  Operations (SOAR) – [badge link]
+- Nov 2, 2026: Google Skills, [Introduction to Google Security
+  Operations (SOAR)](https://www.skills.google/public_profiles/379c9b4e-3882-4e92-bd6c-1841f1043c48/badges/29349665)
 
 ### In progress
 
